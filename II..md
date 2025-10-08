@@ -34,7 +34,7 @@ und kann vom Systemadministrator angepasst oder erweitert werden.
     "10": "Sonstiges"
   }
 }
-
+```
 
 ## Ⅰ.2 · Beschreibung der Parameter
 
