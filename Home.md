@@ -40,14 +40,6 @@ Die Oberfläche gliedert sich in zwei Hauptbereiche:
 
 ---
 
-## 📚 Dokumentation
-
-- [[1. Seitenleiste]]  
-- [[2. Hauptbereich]]  
-- *(Weitere Kapitel folgen z. B. zu Snapshots, Export, Vorlagen …)*
-
----
-
 ## ⚙️ Zielgruppe
 
 Listify richtet sich an **Projektleiter, Ingenieure und Planer**,  
