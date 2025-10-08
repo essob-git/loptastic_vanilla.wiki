@@ -43,7 +43,7 @@ Die Oberfläche gliedert sich in zwei Hauptbereiche:
 ## 📚 Dokumentation
 
 - [[1. Seitenleiste]]  
-- [[Kapitel 2 – Hauptbereich]]  
+- [[2. Hauptbereich]]  
 - *(Weitere Kapitel folgen z. B. zu Snapshots, Export, Vorlagen …)*
 
 ---
