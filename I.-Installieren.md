@@ -1,0 +1,86 @@
+# 🧭 Installation von **Listify**
+
+Diese Anleitung beschreibt die Installation von **Listify** auf einem eigenen Webserver (Apache mit PHP).
+
+---
+
+## ⚙️ Voraussetzungen
+
+- **Apache Webserver** (mit aktiviertem ES6-Support)  
+- **PHP** – aktuelle Version (z. B. PHP 8.2 oder höher)  
+- Schreibrechte im Verzeichnis `app/data/`
+
+---
+
+## 📦 Installation
+
+1. **Projektdateien hochladen**
+
+   Lade alle Dateien und Ordner des Listify-Projekts auf deinen Apache-Server.  
+   Beispielziel:  /var/www/html/listify/
+
+
+2. **PHP aktivieren**
+
+Stelle sicher, dass dein Apache PHP ausführt.  
+Die Standardkonfiguration sollte eine Datei wie `index.php` automatisch erkennen.
+
+3. **Konfigurationsdateien anpassen**
+
+Im Ordner `app/data/` befinden sich Vorlagen-Dateien (Templates), die du aktivieren musst:
+
+| Datei-Vorlage                | Ziel-Datei              | Beschreibung |
+|------------------------------|-------------------------|---------------|
+| `settings.template.json`     | `settings.json`         | Konfiguration (Systemeinstellungen) |
+| `users.template.json`        | `users.json`            | Benutzerverwaltung / Login-Daten |
+
+👉 Entferne jeweils das Suffix `.template` aus dem Dateinamen, sodass die finalen Dateien lauten:
+
+
+app/data/settings.json
+app/data/users.json
+
+
+4. **Dateiberechtigungen prüfen**
+
+Stelle sicher, dass der Webserver Schreibrechte für folgende Dateien hat:
+
+
+app/data/settings.json
+app/data/users.json
+app/data/auth.log
+
+
+---
+
+## 🔑 Standard-Zugangsdaten
+
+| Benutzername | Passwort |
+|---------------|-----------|
+| `admin` | `123456` |
+
+Nach dem ersten Login kannst (und solltest) du das Passwort im Bereich **Einstellungen → Benutzerverwaltung** ändern.
+
+---
+
+## 🚀 Start
+
+Rufe im Browser deine Installation auf, z. B.:
+
+http://localhost/listify/
+
+
+Wenn alles korrekt eingerichtet ist, erscheint der Login-Dialog von **Listify**.
+
+---
+
+## 🧾 Hinweise
+
+- Alle Bibliotheken von Drittanbietern behalten ihre eigenen Lizenzen.  
+- Dieses Projekt steht unter der **MIT-Lizenz**.  
+- Für produktive Nutzung sollte der `app/data/`-Ordner gegen externen Zugriff geschützt werden (z. B. per `.htaccess`).
+
+---
+
+
+
