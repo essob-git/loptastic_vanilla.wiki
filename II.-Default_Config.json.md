@@ -1,4 +1,4 @@
-# Ⅰ · Konfiguration (Default-Config)
+# ⅠI · Konfiguration (Default-Config)
 
 Die **Default-Konfiguration** (`default_config.json`) legt globale Grundeinstellungen für Listify fest.  
 Sie definiert Standardwerte für Darstellung, Verhalten des Editors, Kommentaroptionen und Phasenbezeichnungen.
@@ -8,7 +8,7 @@ und kann vom Systemadministrator angepasst oder erweitert werden.
 
 ---
 
-## Ⅰ.1 · Standardkonfiguration
+## II.1 · Standardkonfiguration
 
 ```json
 {
@@ -36,7 +36,7 @@ und kann vom Systemadministrator angepasst oder erweitert werden.
 }
 ```
 
-## Ⅰ.2 · Beschreibung der Parameter
+## II.2 · Beschreibung der Parameter
 
 | Schlüssel | Typ | Beschreibung |
 |:-----------|:----|:--------------|
@@ -50,7 +50,7 @@ und kann vom Systemadministrator angepasst oder erweitert werden.
 > 💡 Änderungen an diesen Parametern wirken sich nur auf **neu erstellte Projekte** aus,  
 > bestehende Projekte behalten ihre gespeicherte Konfiguration.
 
-## Ⅰ.3 · Kommentar-Kategorien (commentCategories)
+## II.3 · Kommentar-Kategorien (commentCategories)
 
 Die Kommentar-Kategorien dienen der strukturierten Ablage von Notizen,  
 Diskussionen und Änderungsgründen direkt an einem Item.
@@ -69,7 +69,7 @@ Diskussionen und Änderungsgründen direkt an einem Item.
 > und helfen, Einträge thematisch zu gliedern und später zu filtern.
 
 
-## Ⅰ.4 · Phasenbezeichnungen (lists_phase)
+## II.4 · Phasenbezeichnungen (lists_phase)
 
 Die Phasenbezeichnungen definieren die **Projektabschnitte**,  
 die in der Listenverwaltung und den Berichtsvorlagen verwendet werden.
@@ -88,7 +88,7 @@ die in der Listenverwaltung und den Berichtsvorlagen verwendet werden.
 > Sie kann pro Projekt angepasst oder erweitert werden.
 
 
-## Ⅰ.5 · Anpassung und Erweiterung
+## II.5 · Anpassung und Erweiterung
 
 Die Datei `default_config.json` liegt im Programmverzeichnis von Listify  
 und kann mit einem Text-Editor angepasst werden.
