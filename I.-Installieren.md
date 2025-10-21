@@ -77,7 +77,7 @@ Wenn alles korrekt eingerichtet ist, erscheint der Login-Dialog von **Listify**.
 ## 🧾 Hinweise
 
 - Alle Bibliotheken von Drittanbietern behalten ihre eigenen Lizenzen.  
-- Dieses Projekt steht unter der **MIT-Lizenz**.  
+- Dieses Projekt steht unter der **AGPL v3 -Lizenz**.  
 - Für produktive Nutzung sollte der `app/data/`-Ordner gegen externen Zugriff geschützt werden (z. B. per `.htaccess`).
 
 ---
