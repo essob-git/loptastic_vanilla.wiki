@@ -20,7 +20,7 @@
     "honeypot_field": "company_website"
   }
 }
-
+````
 
 Erklärung:
 **registration_mode** = open, approval, closed
