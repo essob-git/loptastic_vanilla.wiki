@@ -36,9 +36,48 @@ Im Ordner `app/data/` befinden sich Vorlagen-Dateien (Templates), die du aktivie
 
 👉 Entferne jeweils das Suffix `.template` aus dem Dateinamen, sodass die finalen Dateien lauten:
 
-
 app/data/settings.json
 app/data/users.json
+
+
+
+3.1. **settings.json**
+
+Beispiel:
+
+````json
+{
+  "registration_mode": "approval",
+  "departments": [
+     "Abteilung A",
+     "Abteilung B"
+      ],
+  "password_policy": {
+    "min_length": 10,
+    "max_length": 128,
+    "require_uppercase": false,
+    "require_lowercase": false,
+    "require_number": false,
+    "require_special": false
+  },
+  "bot_protection": {
+    "enabled": false,
+    "min_form_fill_seconds": 3,
+    "honeypot_field": "company_website"
+  }
+}
+````
+
+Erklärung:
+
+**registration_mode** = open, approval, closed
+
+**departments** = departments muss ein Array sein
+
+**password_policy** Regelt die Vorgaben für Passwörter
+
+**bot_protection** Sicherheitsfunktion für Login und Regist
+
 
 
 4. **Dateiberechtigungen prüfen**
