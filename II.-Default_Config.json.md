@@ -1,6 +1,6 @@
 # ⅠI · Konfiguration (Default-Config)
 
-Die **Default-Konfiguration** (`default_config.json`) legt globale Grundeinstellungen für Listify fest.  
+Die **Default-Konfiguration** (`default_config.json`) legt globale Grundeinstellungen für LopTastic fest.  
 Sie definiert Standardwerte für Darstellung, Verhalten des Editors, Kommentaroptionen und Phasenbezeichnungen.
 
 Diese Konfiguration wird beim ersten Start geladen  
@@ -90,7 +90,7 @@ die in der Listenverwaltung und den Berichtsvorlagen verwendet werden.
 
 ## II.5 · Anpassung und Erweiterung
 
-Die Datei `default_config.json` liegt im Programmverzeichnis von Listify  
+Die Datei `default_config.json` liegt im Programmverzeichnis von LopTastic  
 und kann mit einem Text-Editor angepasst werden.
 
 **Beispiel:**  
