@@ -1,8 +1,11 @@
-````json
 
+````json
 {
   "registration_mode": "approval",
-  "departments": [],
+  "departments": [
+     "Abteilung A",
+     "Abteilung B"
+      ],
   "password_policy": {
     "min_length": 10,
     "max_length": 128,
@@ -17,3 +20,11 @@
     "honeypot_field": "company_website"
   }
 }
+
+
+Erklärung:
+**registration_mode** = open, approval, closed
+**departments** = departments muss ein Array sein
+
+**password_policy** Regelt die Vorgaben für Passwörter
+**bot_protection** Sicherheitsfunktion für Login und Regist
