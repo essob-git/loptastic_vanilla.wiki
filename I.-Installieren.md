@@ -80,6 +80,28 @@ Erklärung:
 
 
 
+3.2. ** Users.json
+
+````json
+    {
+        "id": "adminadmin000001",
+        "first_name": "System",
+        "last_name": "Admin",
+        "userid": "admin",
+        "email": "admin@example.com",
+        "role": "admin",
+        "locked": false,
+        "created_at": "2025-09-20T00:00:00Z",
+        "updated_at": "2025-09-20T00:00:00Z",
+        "last_login_at": "2026-03-01T22:12:07+01:00",
+        "failed_login_attempts": 0,
+        "locked_until": null,
+        "password_hash": "$2y$10$89cENx\/soSa5sfM7bSH25utwkvvuIAbfcNZyDOwWWFBBeLb9kmmh6"
+    }
+]
+````
+
+
 4. **Dateiberechtigungen prüfen**
 
 Stelle sicher, dass der Webserver Schreibrechte für folgende Dateien hat:
