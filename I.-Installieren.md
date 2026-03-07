@@ -1,6 +1,6 @@
-# 🧭 Installation von **Listify**
+# 🧭 Installation von **LopTastic**
 
-Diese Anleitung beschreibt die Installation von **Listify** auf einem eigenen Webserver (Apache mit PHP).
+Diese Anleitung beschreibt die Installation von **LopTastic** auf einem eigenen Webserver (Apache mit PHP).
 
 ---
 
@@ -16,8 +16,8 @@ Diese Anleitung beschreibt die Installation von **Listify** auf einem eigenen We
 
 1. **Projektdateien hochladen**
 
-   Lade alle Dateien und Ordner des Listify-Projekts auf deinen Apache-Server.  
-   Beispielziel:  /var/www/html/listify/
+   Lade alle Dateien und Ordner des LopTastic-Projekts auf deinen Apache-Server.  
+   Beispielziel:  /var/www/html/LopTastic/
 
 
 2. **PHP aktivieren**
@@ -67,10 +67,10 @@ Nach dem ersten Login kannst (und solltest) du das Passwort im Bereich **Einstel
 
 Rufe im Browser deine Installation auf, z. B.:
 
-http://localhost/listify/
+http://localhost/LopTastic/
 
 
-Wenn alles korrekt eingerichtet ist, erscheint der Login-Dialog von **Listify**.
+Wenn alles korrekt eingerichtet ist, erscheint der Login-Dialog von **LopTastic**.
 
 ---
 
