@@ -83,6 +83,7 @@ Erklärung:
 3.2. ** Users.json
 
 ````json
+[
     {
         "id": "adminadmin000001",
         "first_name": "System",
