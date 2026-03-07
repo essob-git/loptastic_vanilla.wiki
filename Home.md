@@ -1,4 +1,4 @@
-**Listify** ist ein webbasiertes Werkzeug zur strukturierten Projekt- und Aufgabenverwaltung.  
+**LopTastic** ist ein webbasiertes Werkzeug zur strukturierten Projekt- und Aufgabenverwaltung.  
 Es kombiniert klassische *Listen- und Gliederungsstrukturen* (H1–H3 + Punkte)  
 mit modernen Funktionen wie Abhängigkeiten, automatischen Fristen, Snapshots und Vorlagen.
 
@@ -42,7 +42,7 @@ Die Oberfläche gliedert sich in zwei Hauptbereiche:
 
 ## ⚙️ Zielgruppe
 
-Listify richtet sich an **Projektleiter, Ingenieure und Planer**,  
+LopTastic richtet sich an **Projektleiter, Ingenieure und Planer**,  
 die strukturierte Aufgabenlisten nach dem *List-of-Points*-Prinzip führen möchten —  
 einfach, übersichtlich und ohne Cloud-Zwang.
 
@@ -50,7 +50,7 @@ einfach, übersichtlich und ohne Cloud-Zwang.
 
 ## 🧩 Lizenz & Nutzung
 
-Listify ist Open Source und steht unter der **MIT-Lizenz**.  
+LopTastic ist Open Source und steht unter der **MIT-Lizenz**.  
 Alle eingebundenen Bibliotheken behalten ihre eigenen Lizenzen.
 
 > 📝 *Diese Wiki-Seiten dienen als offizielle Dokumentation der Anwendung.*
