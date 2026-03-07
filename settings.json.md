@@ -24,7 +24,9 @@
 
 Erklärung:
 **registration_mode** = open, approval, closed
+
 **departments** = departments muss ein Array sein
 
 **password_policy** Regelt die Vorgaben für Passwörter
+
 **bot_protection** Sicherheitsfunktion für Login und Regist
